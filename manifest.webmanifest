@@ -1,0 +1,22 @@
+{
+  "name": "Cân Lúa — Sổ cân điện tử",
+  "short_name": "Cân Lúa",
+  "description": "Nhập số cân theo bảng 5 cột × 5 hàng; tự động cộng và lưu phiếu cân.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f6f3",
+  "theme_color": "#09643b",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

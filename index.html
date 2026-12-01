@@ -8,6 +8,9 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <meta name="apple-mobile-web-app-title" content="Cân Lúa" />
 <meta name="description" content="Ứng dụng cân lúa theo bảng 5 cột x 5 hàng, tự động cộng cân và lưu phiên cân." />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="icon-180.png" />
 <title>Cân Lúa — Nhập nhanh trên iPhone</title>
 <style>
 :root{--green:#087b44;--greenDark:#075b38;--ink:#152720;--muted:#617268;--line:#d9e4dd;--bg:#f2f6f3;--yellow:#fff2a4;--red:#c8242c;--white:#fff;--shadow:0 6px 24px rgba(14,61,39,.08)}
@@ -164,7 +167,7 @@ $('restoreFile').addEventListener('change',async e=>{let file=e.target.files[0];
 $('helpBtn').addEventListener('click',()=>openDialog('helpModal'));$('demoBtn').addEventListener('click',seedDemo);
 document.querySelectorAll('[data-close]').forEach(btn=>btn.addEventListener('click',()=>closeDialog(btn.dataset.close)));
 document.querySelectorAll('dialog').forEach(d=>{d.addEventListener('click',e=>{if(e.target===d)d.close()})});
-
+if('serviceWorker' in navigator && /^https?:$/.test(location.protocol))navigator.serviceWorker.register('./sw.js').catch(()=>{});
 }
 setup();
 })();
